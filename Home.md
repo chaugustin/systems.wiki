@@ -9,13 +9,13 @@ Access to the large clusters (Tiger, Della, Orbital and Hecate) is granted on th
 ## Storage
 
 
-<p>Nobel uses the OIT home file system for storage.  Adroit has its own file system.  All other clusters use the /tigress parallel file system.   All /tigress users are automatically given 512 GB storage quota and  access to the tigressdata server for interactive access to their /tigress files.</p>
+Nobel uses the OIT home file system for storage.  Adroit has its own file system.  All other clusters use the /tigress parallel file system.   All /tigress users are automatically given 512 GB storage quota and  access to the tigressdata server for interactive access to their /tigress files.
 
 
-<p><strong>Proposals</strong></p>
+## Proposals
 
 
-<p>Proposals for the TIGRESS systems should be submitted as PDF or MS Word documents not to exceed 3 pages. The proposal, which should be emailed to <a href="mailto:curt@Princeton.EDU"><strong>curt@Princeton.EDU</strong></a>, should include:</p>
+Proposals for the TIGRESS systems should be submitted as PDF or MS Word documents not to exceed 3 pages. The proposal, which should be emailed to <a href="mailto:curt@Princeton.EDU"><strong>curt@Princeton.EDU</strong></a>, should include:
 
 
 <ul>
