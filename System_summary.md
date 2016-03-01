@@ -3,7 +3,7 @@
 
 Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.
 
-**Nobel** and **Adroit** are production systems that are available to any Princeton user.  Nobel is mainly used for course work and consists of a pair of fairly large, multi-core systems.  For storage, it uses the OIT home file system (the H: drive). Anyone with a Princeton Unix account can use Nobel.
+**Nobel** and **Adroit** are production systems that are available to any Princeton user.  Nobel is mainly used for course work and consists of a pair of fairly large, multi-core systems.  For storage, it uses the OIT home file system (the H: drive). 
 
 **Adroit** is a small cluster that is used for development, debugging and small production runs.  It is generally
 intended to be a first step before moving work to one of the bigger clusters.  It has more total cores than Nobel, but parallelizing software such as MPI is required to make use of them.  It has its own file system.
