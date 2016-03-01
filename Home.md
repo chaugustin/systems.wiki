@@ -49,8 +49,6 @@ Proposals for the TIGRESS systems should be submitted as PDF or MS Word document
     
 </ul>
 
-    </li>
-
     
 <li>The resource requirements for your project:
     
@@ -71,7 +69,6 @@ Proposals for the TIGRESS systems should be submitted as PDF or MS Word document
     
 </ul>
 
-    </li>
 
     
 <li>A few references or citations</li>
