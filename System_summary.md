@@ -7,7 +7,7 @@ Research Computing operates a number of different computing systems designed for
 
 **Adroit** is a small cluster that is used for development, debugging and small production runs.  It has more total cores than Nobel, but parallelizing software such as MPI is required to make use of them.  It has its own file system.
 
-**Mcmillan** is a small cluster that provides access to GPUs for testing and software development. Larger numbers of GPU nodes are available on Tiger, but use of Tiger requires a proposal or faculty approval.
+**Mcmillan** is a small experimental cluster that provides access to GPUs for testing and software development. Larger numbers of GPU nodes are available on Tiger, but use of Tiger requires a proposal or faculty approval.
 
 Any Princeton user can get access to Adroit and Macmillan by filling out an on-line registration form (<a href="http://www.princeton.edu/researchcomputing/computational-hardware/adroit/registration/" target="_blank">Adroit registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/nobel/registration/" target="_blank">Nobel registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/experimental-systems/mcmillan/registration/" target="_blank">Macmillan registration</a>).
 
