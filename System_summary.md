@@ -3,18 +3,18 @@
 
 Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.
 
-Nobel and Adroit are intended for course work.  Nobel consists of a pair of fairly large, multi-core systems.  For storage, it uses the OIT home file system (the H: drive). Anyone with a Princeton Unix account can use Nobel.
+**Nobel** and **Adroit** are intended for course work.  **Nobel** consists of a pair of fairly large, multi-core systems.  For storage, it uses the OIT home file system (the H: drive). Anyone with a Princeton Unix account can use **Nobel**.
 
-Adroit is a small cluster.  It has more total cores than Nobel, but parallelizing software such as MPI is required to make use of them.  It has its own file system.
+**Adroit** is a small cluster.  It has more total cores than **Nobel**, but parallelizing software such as MPI is required to make use of them.  It has its own file system.
 
-Mcmillan is a small cluster that provides access to GPUs for testing and software development. Larger numbers of GPU nodes are available on Tiger, but use of Tiger requires a proposal or faculty approval.
+**Mcmillan** is a small cluster that provides access to GPUs for testing and software development. Larger numbers of GPU nodes are available on **Tiger**, but use of **Tiger** requires a proposal or faculty approval.
 
-Any Princeton user can get access to Adroit and Macmillan by filling out an on-line request form.
+Any Princeton user can get access to **Adroit** and **Macmillan** by filling out an on-line request form.
 
-Della and Tiger are large general purpose clusters with hundreds of nodes. Della performs well for most parallel processing jobs.  Tiger is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  Della and Tiger share the /tigress file system with Orbital and Hecate.
+**Della** and **Tiger** are large general purpose clusters with hundreds of nodes. **Della** performs well for most parallel processing jobs.  **Tiger** is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  **Della** and **Tiger** share the /tigress file system with **Orbital** and **Hecate**.
 
-Hecate is a special purpose computer with a large number of available processors that share a huge memory.  Tasks that need more memory than is available on Della or Tiger may be candidates for Hecate.  Potential users should consult with Research Computing staff before submitting a proposal to use Hecate.
+**Hecate** is a special purpose computer with a large number of available processors that share a huge memory.  Tasks that need more memory than is available on **Della** or **Tiger** may be candidates for **Hecate**.  Potential users should consult with Research Computing staff before submitting a proposal to use **Hecate**.
 
-Orbital is a large cluster dedicated mostly to Astrophysical Science and Physics.  Getting access requires a proposal and approval of the associated faculty.    Orbital is very near the end of its life.
+**Orbital** is a large cluster dedicated mostly to Astrophysical Science and Physics.  Getting access requires a proposal and approval of the associated faculty.    **Orbital** is very near the end of its life.
 
-Bd (big data) is a special purpose cluster with a small number of very large nodes running the Hadoop software ecosystem. Getting access requires a proposal and approval of the associated faculty.
+**Bd** (big data) is a special purpose cluster with a small number of very large nodes running the Hadoop software ecosystem. Getting access requires a proposal and approval of the associated faculty.
