@@ -12,10 +12,12 @@ intended to be a first step before moving work to one of the bigger clusters.  I
 
 Any Princeton user can get access to Nobel, Adroit or Macmillan by filling out an on-line registration form (<a href="http://www.princeton.edu/researchcomputing/computational-hardware/adroit/registration/" target="_blank">Adroit registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/nobel/registration/" target="_blank">Nobel registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/experimental-systems/mcmillan/registration/" target="_blank">Mcmillan registration</a>).
 
-**Della** and **Tiger** are large general purpose clusters with hundreds of nodes. Della performs well for most parallel processing jobs.  Tiger is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  Della and Tiger share the /tigress file system with Hecate and Orbital.
+**Della** and **Tiger** are large general purpose clusters with hundreds of nodes. Della performs well for most parallel processing jobs.  Tiger is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  Della and Tiger share the /tigress file system with Hecate, Orbital and Tigressdata.
 
 **Hecate** is a special purpose computer with a large number of available processors that share a huge memory.  Tasks that need more memory than is available on Della or Tiger may be candidates for Hecate.  Potential users should consult with Research Computing staff before submitting a proposal to use Hecate.
 
 **Orbital** is a large cluster dedicated mostly to Astrophysical Science and Physics.  Getting access requires a proposal and approval of the associated faculty.  Orbital is very near the end of its life.
 
 **Bd** (big data) is a special purpose cluster with a small number of very large nodes running the Hadoop software ecosystem. Getting access requires a proposal and approval of the associated faculty.
+
+**Tigressdata** is a single computer, with 20 processing cores and 512 G of RAM and two nVidia K20 GPUs that can access the /tigress file system.  The system is intended for developing, debugging, and testing codes, for small production jobs as well as for post-processing and remote visualization of data produced on the large clusters and stored in /tigress.
