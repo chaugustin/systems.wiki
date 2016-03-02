@@ -6,7 +6,7 @@ Two small clusters (Adroit and Nobel) are available on request to all Princeton 
 
 Access to the large clusters (Tiger, Della, Orbital and Hecate) is granted on the basis of proposals from  faculty members directing the related research projects.  After a proposal has been accepted, the faculty member need only send e-mail to <a href="mailto:cses@princeton.edu"><strong>cses@princeton.edu</strong></a> in order to add individual users.
 
-More information is available on the [Choosing the right system](/chaugustin/systems/wiki/System_summary) page
+More information is available on the [Which System to Use](/chaugustin/systems/wiki/System_summary) page
 
 ## Storage
 
