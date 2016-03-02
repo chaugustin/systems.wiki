@@ -1,5 +1,5 @@
 
-# Which research computing system to use
+# Which system to use
 
 Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.
 
