@@ -20,4 +20,4 @@ Any Princeton user can get access to Nobel, Adroit or Macmillan by filling out a
 
 **Bd** (big data) is a special purpose cluster with a small number of very large nodes running the Hadoop software ecosystem. Getting access requires a proposal and approval of the associated faculty.
 
-**Tigressdata** is a single computer, with 20 processing cores and 512 G of RAM and two nVidia K20 GPUs that can access the /tigress file system.  The system is intended for developing, debugging, and testing codes, for small production jobs as well as for post-processing and remote visualization of data produced on the large clusters and stored in /tigress.
+**Tigressdata** is a single computer, with 20 processing cores and 512 G of RAM and two nVidia K20 GPUs that can access the /tigress file system.  The system is intended for developing, debugging, and testing codes, for small production jobs and for post-processing and remote visualization of data produced on the large clusters and stored in /tigress.
