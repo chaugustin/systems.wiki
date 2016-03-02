@@ -12,7 +12,7 @@ intended to be a first step before moving work to one of the bigger clusters.  I
 
 Any Princeton user can get access to Nobel, Adroit or Macmillan by filling out an on-line registration form (<a href="http://www.princeton.edu/researchcomputing/computational-hardware/adroit/registration/" target="_blank">Adroit registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/nobel/registration/" target="_blank">Nobel registration</a>, <a href="https://www.princeton.edu/researchcomputing/computational-hardware/experimental-systems/mcmillan/registration/" target="_blank">Mcmillan registration</a>).
 
-**Della** and **Tiger** are large general purpose clusters with hundreds of nodes. Della performs well for most parallel processing jobs.  Tiger is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  Della and Tiger share the /tigress file system with Orbital and Hecate.
+**Della** and **Tiger** are large general purpose clusters with hundreds of nodes. Della performs well for most parallel processing jobs.  Tiger is used by the largest, most demanding parallel codes.  Getting access to either system requires a proposal or approval from a faculty member with an approved proposal.  Della and Tiger share the /tigress file system with Hecate and Orbital.
 
 **Hecate** is a special purpose computer with a large number of available processors that share a huge memory.  Tasks that need more memory than is available on Della or Tiger may be candidates for Hecate.  Potential users should consult with Research Computing staff before submitting a proposal to use Hecate.
 
