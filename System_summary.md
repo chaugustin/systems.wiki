@@ -7,7 +7,7 @@ Research Computing operates a number of different computing systems designed for
 
 **Nobel** is mainly used for course work and consists of a pair of large, multi-core servers.  It is a good choice for jobs that need more time or processing power than a personal laptop can provide.  For storage, it uses the OIT home file system (the H: drive). 
 
-**Adroit** is a small cluster that is used for development, debugging and small production runs.  It works well for small parallel jobs and as a first step before moving work to one of the bigger clusters.  It has more total cores than Nobel, but parallelizing software such as MPI is required to make use of them.  It has its own file system.
+**Adroit** is a small cluster that is used for development, debugging and small production runs.  It works well for small parallel jobs and as a first step before moving work to one of the bigger clusters.  It has eight computing nodes with more total cores than Nobel, but parallelizing software is needed to use more than one node for a single job.  It has its own file system.
 
 **Mcmillan** is a small experimental cluster that provides access to GPUs for testing and software development. Larger numbers of GPU nodes are available on Tiger, but use of Tiger requires a proposal or faculty approval. Because McMillan is an experimental system, no files are ever backed up.  A lost file is gone forever.
 
