@@ -1,9 +1,9 @@
 
 # Which System to Use
 
-Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.  The system names in the descriptions below are links to more detailed configuration information.
+Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.  
 
-**Nobel** and **Adroit** are production systems that are available to any Princeton user.  
+The system names in the descriptions below are links to more detailed configuration information.
 
 **[Nobel](http://www.princeton.edu/researchcomputing/computational-hardware/nobel/)** is mainly used for course work and consists of a pair of large, multi-core servers.  It is a good choice for jobs that need more time or processing power than a personal laptop can provide.  For storage, it uses the OIT home file system (the H: drive). 
 
