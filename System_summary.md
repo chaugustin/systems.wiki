@@ -1,7 +1,7 @@
 
 # Which System to Use
 
-Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.
+Research Computing operates a number of different computing systems designed for the varying needs of Princeton faculty and students.  The system names in the descriptions below are links to more detailed configuration information.
 
 **Nobel** and **Adroit** are production systems that are available to any Princeton user.  
 
