@@ -5,7 +5,7 @@ Research Computing operates a number of different computing systems designed for
 
 The system names in the descriptions below are links to more detailed configuration information.
 
-**[Nobel](http://www.princeton.edu/researchcomputing/computational-hardware/nobel/)** is mainly used for course work and consists of a pair of large, multi-core servers.  It is a good choice for jobs that need more time or processing power than a personal laptop can provide.  For storage, it uses the OIT home file system (the H: drive). 
+**[Nobel](http://www.princeton.edu/researchcomputing/computational-hardware/nobel/)** consists of a pair of large, multi-core servers.  It is a good choice for jobs that need more time or processing power than a personal laptop can provide, and it is frequently used for course work.  For storage, it uses the OIT home file system (the H: drive). 
 
 **[Adroit](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/)** is a small cluster that is used for development, debugging and small production runs.  It works well for small parallel jobs and as a first step before moving work to one of the bigger clusters.  It has eight computing nodes with more total cores than Nobel, but parallelizing software is needed to use more than one node for a single job.  It has its own file system.
 
